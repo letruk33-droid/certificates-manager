@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Багги «Кросс-1» — комплект чертежей</title>
+<style>
+  :root{
+    --bg:#12151a; --card:#1b1f27; --line:#2c3340; --txt:#e8edf4;
+    --dim:#93a0b4; --acc:#f0a04b; --acc2:#6fb3ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  header{padding:38px 32px 24px;border-bottom:1px solid var(--line);
+         background:linear-gradient(180deg,#161a21,#12151a)}
+  h1{margin:0 0 6px;font-size:30px;letter-spacing:-.02em}
+  h1 span{color:var(--acc)}
+  .sub{color:var(--dim);max-width:760px}
+  .meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px}
+  .meta div{font-size:13px;color:var(--dim)}
+  .meta b{display:block;color:var(--txt);font-size:17px;font-weight:600}
+  main{padding:26px 32px 60px;max-width:1500px;margin:0 auto}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(430px,1fr));gap:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        overflow:hidden;display:flex;flex-direction:column}
+  .card a.shot{display:block;background:#fff;line-height:0}
+  .card img{width:100%;height:auto;display:block}
+  .card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}
+  .num{color:var(--acc);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+  .name{font-size:17px;font-weight:600}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:10px;
+       color:var(--dim);font-size:13px;margin-top:2px}
+  .links a{color:var(--acc2);text-decoration:none;border-bottom:1px dotted #3b4a5f}
+  .links a:hover{color:#9ecbff}
+  footer{padding:22px 32px 50px;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}
+  footer b{color:var(--txt)}
+  .warn{margin-top:14px;padding:12px 14px;border-left:3px solid var(--acc);
+        background:#1d2027;color:#c9d4e2;font-size:13px;border-radius:0 8px 8px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>Багги <span>«Кросс-1»</span> — комплект чертежей</h1>
+  <p class="sub">Одноместный кросс-багги: двигатель 250 см³ с КПП, пространственная
+  трубчатая рама, полностью независимая двухрычажная подвеска, цепной привод
+  на редуктор с дифференциалом. 8 листов A2, спецификация и технология сборки.</p>
+  <div class="meta">
+    <div><b>2700 × 1754 × 1400</b>габариты, мм</div>
+    <div><b>2050</b>база, мм</div>
+    <div><b>1520 / 1500</b>колея П / З, мм</div>
+    <div><b>300 / 350</b>ход подвески, мм</div>
+    <div><b>340 / 430</b>масса сухая / полная, кг</div>
+    <div><b>25×8-12 / 25×10-12</b>колёса</div>
+  </div>
+</header>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="warn">
+    Комплект — проектная документация, а не готовое изделие. Перед постройкой
+    обязательны проверка прочности рамы и узлов, контроль сварки и требований
+    безопасности. Багги не предназначен для дорог общего пользования.
+    Подробнее — в <b>README.md</b>.
+  </div>
+</main>
+
+<footer>
+  <b>Документы:</b> README.md · СПЕЦИФИКАЦИЯ.md · ТЕХНОЛОГИЯ_СБОРКИ.md ·
+  векторные листы в <b>drawings/</b> (SVG) и <b>pdf/</b> (A2, 1:1).
+</footer>
+
+<script>
+const sheets = [
+  ["01","КБ-01.00.00 ВО","Общий вид","Сбоку, сверху, спереди · 1:10, 1:20","01-obshiy-vid"],
+  ["02","КБ-01.01.00 СБ","Рама сварная","Виды, координаты узлов, раскрой · 1:10","02-rama"],
+  ["03","КБ-01.02.00 СБ","Подвеска передняя","2-рычажная, ход 300 мм · 1:5","03-podveska-perednyaya"],
+  ["04","КБ-01.03.00 СБ","Подвеска задняя","Полуоси со ШРУСами, ход 350 · 1:10, 1:5","04-podveska-zadnyaya"],
+  ["05","КБ-01.04.00 СБ","Рулевое управление","Рейка, тяги, колонка, Аккерман · 1:5, 1:10","05-rulevoe"],
+  ["06","КБ-01.05.00 СБ","Привод и тормоза","Цепь 520, редуктор, схема гидравлики · 1:10","06-privod-tormoza"],
+  ["07","КБ-01.06.00 СБ","Кокпит","Посадка, сиденье, органы управления · 1:10","07-kokpit-organy"],
+  ["08","КБ-01.07.00 СБ","Каркас безопасности","Зона выживания, крепления ремней · 1:10","08-karkas-bezopasnosti"],
+];
+const grid = document.getElementById('grid');
+grid.innerHTML = sheets.map(([n,d,name,note,file]) => `
+  <article class="card">
+    <a class="shot" href="pdf/${file}.pdf" title="Открыть PDF">
+      <img src="drawings/${file}.svg" alt="Лист ${n}: ${name}" loading="lazy">
+    </a>
+    <div class="body">
+      <div class="num">Лист ${n} · ${d}</div>
+      <div class="name">${name}</div>
+      <div class="row"><span>${note}</span>
+        <span class="links"><a href="pdf/${file}.pdf">PDF</a> · <a href="drawings/${file}.svg">SVG</a></span>
+      </div>
+    </div>
+  </article>`).join('');
+</script>
+</body>
+</html>

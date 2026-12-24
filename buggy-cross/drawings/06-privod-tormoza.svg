@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0mm" height="420.0mm" viewBox="0 0 594.0 420.0">
+<rect width="100%" height="100%" fill="white"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<line x1="5.000" y1="415.000" x2="5.000" y2="5.000" stroke="#000" stroke-width="0.180"/>
+<polygon points="20.000,415.000 589.000,415.000 589.000,5.000 20.000,5.000" fill="none" stroke="#000" stroke-width="0.900"/>
+<polygon points="404.000,415.000 589.000,415.000 589.000,363.000 404.000,363.000" fill="none" stroke="#000" stroke-width="0.550"/>
+<line x1="450.000" y1="415.000" x2="450.000" y2="363.000" stroke="#000" stroke-width="0.180"/>
+<line x1="404.000" y1="397.000" x2="589.000" y2="397.000" stroke="#000" stroke-width="0.180"/>
+<line x1="450.000" y1="381.000" x2="589.000" y2="381.000" stroke="#000" stroke-width="0.180"/>
+<text x="406.000" y="371.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">Разраб.</text>
+<text x="417.000" y="371.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">______</text>
+<text x="406.000" y="379.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">Пров.</text>
+<text x="417.000" y="379.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">______</text>
+<text x="406.000" y="387.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">Н.контр.</text>
+<text x="417.000" y="387.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">______</text>
+<text x="406.000" y="395.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">Утв.</text>
+<text x="417.000" y="395.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">______</text>
+<text x="453.000" y="375.000" font-family="DejaVu Sans" font-size="4.60" font-weight="bold" fill="#000" text-anchor="start">КБ-01.05.00 СБ</text>
+<text x="453.000" y="385.000" font-family="DejaVu Sans" font-size="3.40" font-weight="bold" fill="#000" text-anchor="start">Привод цепной и тормоза гидравлические</text>
+<line x1="512.000" y1="397.000" x2="512.000" y2="381.000" stroke="#000" stroke-width="0.180"/>
+<line x1="546.000" y1="397.000" x2="546.000" y2="381.000" stroke="#000" stroke-width="0.180"/>
+<text x="452.000" y="386.500" font-family="DejaVu Sans" font-size="2.50" font-weight="normal" fill="#000" text-anchor="start"></text>
+<text x="453.000" y="389.500" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">Лит.</text>
+<text x="513.000" y="389.500" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">Масса</text>
+<text x="547.000" y="389.500" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">Масштаб</text>
+<text x="453.000" y="394.500" font-family="DejaVu Sans" font-size="3.00" font-weight="normal" fill="#000" text-anchor="start">Сборочная единица</text>
+<text x="513.000" y="394.500" font-family="DejaVu Sans" font-size="3.00" font-weight="normal" fill="#000" text-anchor="start">—</text>
+<text x="547.000" y="394.500" font-family="DejaVu Sans" font-size="3.20" font-weight="bold" fill="#000" text-anchor="start">1:10</text>
+<text x="408.000" y="404.000" font-family="DejaVu Sans" font-size="3.00" font-weight="normal" fill="#000" text-anchor="start">Лист 6</text>
+<text x="408.000" y="411.000" font-family="DejaVu Sans" font-size="3.00" font-weight="normal" fill="#000" text-anchor="start">Листов 8</text>
+<text x="444.000" y="404.000" font-family="DejaVu Sans" font-size="3.00" font-weight="bold" fill="#000" text-anchor="start">A2</text>
+<text x="444.000" y="411.000" font-family="DejaVu Sans" font-size="2.60" font-weight="normal" fill="#000" text-anchor="start">24.12.2026</text>
+<text x="474.000" y="404.000" font-family="DejaVu Sans" font-size="2.80" font-weight="normal" fill="#000" text-anchor="start">Проект «Кросс-1»</text>
+<text x="474.000" y="411.000" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">Частная мастерская</text>
+<line x1="150.000" y1="98.000" x2="300.000" y2="98.000" stroke="#000" stroke-width="0.180"/>
+<line x1="152.000" y1="99.000" x2="155.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="160.000" y1="99.000" x2="163.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="168.000" y1="99.000" x2="171.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="176.000" y1="99.000" x2="179.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="184.000" y1="99.000" x2="187.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="192.000" y1="99.000" x2="195.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="200.000" y1="99.000" x2="203.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="208.000" y1="99.000" x2="211.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="216.000" y1="99.000" x2="219.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="224.000" y1="99.000" x2="227.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="232.000" y1="99.000" x2="235.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="240.000" y1="99.000" x2="243.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="248.000" y1="99.000" x2="251.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="256.000" y1="99.000" x2="259.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="264.000" y1="99.000" x2="267.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="272.000" y1="99.000" x2="275.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="280.000" y1="99.000" x2="283.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<line x1="288.000" y1="99.000" x2="291.000" y2="103.000" stroke="#000" stroke-width="0.180"/>
+<circle cx="250.000" cy="66.250" r="31.750" fill="none" stroke="#000" stroke-width="0.150" stroke-dasharray="3.00 1.60"/>
+<circle cx="250.000" cy="66.250" r="15.250" fill="none" stroke="#000" stroke-width="0.350"/>
+<circle cx="250.000" cy="66.250" r="4.800" fill="none" stroke="#000" stroke-width="0.150" stroke-dasharray="3.00 1.60"/>
+<circle cx="250.000" cy="66.250" r="8.388" fill="none" stroke="#000" stroke-width="0.180"/>
+<line x1="250.000" y1="66.250" x2="255.159" y2="64.654" stroke="#000" stroke-width="0.180"/>
+<line x1="250.000" y1="66.250" x2="250.076" y2="60.851" stroke="#000" stroke-width="0.180"/>
+<line x1="250.000" y1="66.250" x2="244.888" y2="64.509" stroke="#000" stroke-width="0.180"/>
+<line x1="250.000" y1="66.250" x2="246.764" y2="70.573" stroke="#000" stroke-width="0.180"/>
+<line x1="250.000" y1="66.250" x2="253.112" y2="70.663" stroke="#000" stroke-width="0.180"/>
+<polygon points="222.000,26.500 221.914,25.622 221.657,24.778 221.242,24.000 220.682,23.318 220.000,22.758 219.222,22.343 218.378,22.086 217.500,22.000 183.500,22.000 182.622,22.086 181.778,22.343 181.000,22.758 180.318,23.318 179.758,24.000 179.343,24.778 179.086,25.622 179.000,26.500 179.000,60.500 179.086,61.378 179.343,62.222 179.758,63.000 180.318,63.682 181.000,64.242 181.778,64.657 182.622,64.914 183.500,65.000 217.500,65.000 218.378,64.914 219.222,64.657 220.000,64.242 220.682,63.682 221.242,63.000 221.657,62.222 221.914,61.378 222.000,60.500" fill="none" stroke="#000" stroke-width="0.350"/>
+<line x1="182.000" y1="61.000" x2="219.000" y2="61.000" stroke="#000" stroke-width="0.180"/>
+<line x1="182.000" y1="56.143" x2="219.000" y2="56.143" stroke="#000" stroke-width="0.180"/>
+<line x1="182.000" y1="51.286" x2="219.000" y2="51.286" stroke="#000" stroke-width="0.180"/>
+<line x1="182.000" y1="46.429" x2="219.000" y2="46.429" stroke="#000" stroke-width="0.180"/>
+<line x1="182.000" y1="41.571" x2="219.000" y2="41.571" stroke="#000" stroke-width="0.180"/>
+<line x1="182.000" y1="36.714" x2="219.000" y2="36.714" stroke="#000" stroke-width="0.180"/>
+<line x1="182.000" y1="31.857" x2="219.000" y2="31.857" stroke="#000" stroke-width="0.180"/>
+<polygon points="185.000,22.000 204.000,22.000 204.000,15.000 185.000,15.000" fill="none" stroke="#000" stroke-width="0.350"/>
+<line x1="196.859" y1="55.403" x2="247.584" y2="53.408" stroke="#000" stroke-width="0.350"/>
+<line x1="197.837" y1="55.499" x2="250.466" y2="53.691" stroke="#000" stroke-width="0.350"/>
+<circle cx="197.000" cy="59.000" r="3.600" fill="none" stroke="#000" stroke-width="0.350"/>
+<circle cx="248.000" cy="64.000" r="10.600" fill="none" stroke="#000" stroke-width="0.350"/>
+<circle cx="197.000" cy="59.000" r="1.260" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="248.000" cy="64.000" r="3.710" fill="none" stroke="#000" stroke-width="0.180"/>
+<circle cx="248.000" cy="64.000" r="9.500" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<circle cx="250.000" cy="66.250" r="9.500" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<line x1="248.000" y1="64.000" x2="250.000" y2="66.250" stroke="#000" stroke-width="0.350"/>
+<circle cx="250.000" cy="66.250" r="12.000" fill="none" stroke="#000" stroke-width="0.350"/>
+<circle cx="223.000" cy="60.800" r="2.600" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="40.000" y="20.000" font-family="DejaVu Sans" font-size="4.00" font-weight="bold" fill="#000" text-anchor="start">ВИД СБОКУ (привод)</text>
+<text x="90.720" y="20.000" font-family="DejaVu Sans" font-size="2.72" font-weight="normal" fill="#000" text-anchor="start">(1:10)</text>
+<line x1="197.000" y1="71.500" x2="197.000" y2="71.000" stroke="#000" stroke-width="0.180"/>
+<line x1="248.000" y1="71.500" x2="248.000" y2="71.000" stroke="#000" stroke-width="0.180"/>
+<line x1="197.000" y1="73.000" x2="248.000" y2="73.000" stroke="#000" stroke-width="0.150"/>
+<polygon points="197.000,73.000 194.000,73.900 194.000,72.100" fill="#000" stroke="#000" stroke-width="0.100"/>
+<polygon points="248.000,73.000 251.000,72.100 251.000,73.900" fill="#000" stroke="#000" stroke-width="0.100"/>
+<rect x="219.840" y="70.028" width="5.320" height="2.520" fill="white" opacity="0.92"/>
+<text x="222.500" y="71.900" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="middle">510</text>
+<line x1="172.500" y1="98.000" x2="162.000" y2="98.000" stroke="#000" stroke-width="0.180"/>
+<line x1="172.500" y1="59.000" x2="162.000" y2="59.000" stroke="#000" stroke-width="0.180"/>
+<line x1="164.000" y1="98.000" x2="164.000" y2="59.000" stroke="#000" stroke-width="0.150"/>
+<polygon points="164.000,98.000 164.900,101.000 163.100,101.000" fill="#000" stroke="#000" stroke-width="0.100"/>
+<polygon points="164.000,59.000 163.100,56.000 164.900,56.000" fill="#000" stroke="#000" stroke-width="0.100"/>
+<rect x="160.230" y="76.706" width="5.140" height="2.415" fill="white" opacity="0.92" transform="rotate(-90.000 162.800 78.500)"/>
+<text x="162.800" y="78.500" font-family="DejaVu Sans" font-size="2.30" font-weight="normal" fill="#000" text-anchor="middle" transform="rotate(-90.000 162.800 78.500)">390</text>
+<line x1="40.000" y1="270.000" x2="170.000" y2="270.000" stroke="#000" stroke-width="0.150" stroke-dasharray="16.00 2.50 2.50 2.50"/>
+<polygon points="59.000,289.000 102.000,289.000 102.000,251.000 59.000,251.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<line x1="77.000" y1="290.700" x2="128.000" y2="290.800" stroke="#000" stroke-width="0.350"/>
+<line x1="77.000" y1="288.300" x2="128.000" y2="288.200" stroke="#000" stroke-width="0.350"/>
+<line x1="76.200" y1="290.700" x2="77.800" y2="290.700" stroke="#000" stroke-width="0.350"/>
+<line x1="76.200" y1="288.300" x2="77.800" y2="288.300" stroke="#000" stroke-width="0.350"/>
+<line x1="127.000" y1="290.800" x2="129.000" y2="290.800" stroke="#000" stroke-width="0.350"/>
+<line x1="127.000" y1="288.200" x2="129.000" y2="288.200" stroke="#000" stroke-width="0.350"/>
+<polygon points="117.000,279.500 139.000,279.500 139.000,260.500 117.000,260.500" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<polygon points="126.002,260.421 128.002,209.921 131.998,210.079 129.998,260.579" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<circle cx="130.000" cy="208.000" r="3.400" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<polygon points="161.750,186.300 161.673,185.520 161.446,184.769 161.076,184.078 160.578,183.472 159.972,182.974 159.281,182.604 158.530,182.377 157.750,182.300 102.250,182.300 101.470,182.377 100.719,182.604 100.028,182.974 99.422,183.472 98.924,184.078 98.554,184.769 98.327,185.520 98.250,186.300 98.250,203.700 98.327,204.480 98.554,205.231 98.924,205.922 99.422,206.528 100.028,207.026 100.719,207.396 101.470,207.623 102.250,207.700 157.750,207.700 158.530,207.623 159.281,207.396 159.972,207.026 160.578,206.528 161.076,205.922 161.446,205.231 161.673,204.480 161.750,203.700" fill="none" stroke="#000" stroke-width="0.150" stroke-dasharray="3.00 1.60"/>
+<polygon points="145.250,187.856 145.212,187.466 145.098,187.091 144.913,186.745 144.664,186.442 144.361,186.193 144.015,186.008 143.640,185.894 143.250,185.856 116.750,185.856 116.360,185.894 115.985,186.008 115.639,186.193 115.336,186.442 115.087,186.745 114.902,187.091 114.788,187.466 114.750,187.856 114.750,202.144 114.788,202.534 114.902,202.909 115.087,203.255 115.336,203.558 115.639,203.807 115.985,203.992 116.360,204.106 116.750,204.144 143.250,204.144 143.640,204.106 144.015,203.992 144.361,203.807 144.664,203.558 144.913,203.255 145.098,202.909 145.212,202.534 145.250,202.144" fill="none" stroke="#000" stroke-width="0.180"/>
+<line x1="98.250" y1="195.000" x2="161.750" y2="195.000" stroke="#000" stroke-width="0.150" stroke-dasharray="16.00 2.50 2.50 2.50"/>
+<polygon points="128.800,207.000 131.200,207.000 131.200,183.000 128.800,183.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<polygon points="115.000,210.000 121.000,210.000 121.000,204.000 115.000,204.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<polygon points="129.998,279.421 131.998,329.921 128.002,330.079 126.002,279.579" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<circle cx="130.000" cy="332.000" r="3.400" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<polygon points="161.750,336.300 161.673,335.520 161.446,334.769 161.076,334.078 160.578,333.472 159.972,332.974 159.281,332.604 158.530,332.377 157.750,332.300 102.250,332.300 101.470,332.377 100.719,332.604 100.028,332.974 99.422,333.472 98.924,334.078 98.554,334.769 98.327,335.520 98.250,336.300 98.250,353.700 98.327,354.480 98.554,355.231 98.924,355.922 99.422,356.528 100.028,357.026 100.719,357.396 101.470,357.623 102.250,357.700 157.750,357.700 158.530,357.623 159.281,357.396 159.972,357.026 160.578,356.528 161.076,355.922 161.446,355.231 161.673,354.480 161.750,353.700" fill="none" stroke="#000" stroke-width="0.150" stroke-dasharray="3.00 1.60"/>
+<polygon points="145.250,337.856 145.212,337.466 145.098,337.091 144.913,336.745 144.664,336.442 144.361,336.193 144.015,336.008 143.640,335.894 143.250,335.856 116.750,335.856 116.360,335.894 115.985,336.008 115.639,336.193 115.336,336.442 115.087,336.745 114.902,337.091 114.788,337.466 114.750,337.856 114.750,352.144 114.788,352.534 114.902,352.909 115.087,353.255 115.336,353.558 115.639,353.807 115.985,353.992 116.360,354.106 116.750,354.144 143.250,354.144 143.640,354.106 144.015,353.992 144.361,353.807 144.664,353.558 144.913,353.255 145.098,352.909 145.212,352.534 145.250,352.144" fill="none" stroke="#000" stroke-width="0.180"/>
+<line x1="98.250" y1="345.000" x2="161.750" y2="345.000" stroke="#000" stroke-width="0.150" stroke-dasharray="16.00 2.50 2.50 2.50"/>
+<polygon points="128.800,357.000 131.200,357.000 131.200,333.000 128.800,333.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<polygon points="115.000,330.000 121.000,330.000 121.000,324.000 115.000,324.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="40.000" y="168.000" font-family="DejaVu Sans" font-size="4.00" font-weight="bold" fill="#000" text-anchor="start">ПЛАН (моторный отсек)</text>
+<text x="98.340" y="168.000" font-family="DejaVu Sans" font-size="2.72" font-weight="normal" fill="#000" text-anchor="start">(1:10)</text>
+<line x1="77.000" y1="248.500" x2="77.000" y2="248.000" stroke="#000" stroke-width="0.180"/>
+<line x1="128.000" y1="248.500" x2="128.000" y2="248.000" stroke="#000" stroke-width="0.180"/>
+<line x1="77.000" y1="250.000" x2="128.000" y2="250.000" stroke="#000" stroke-width="0.150"/>
+<polygon points="77.000,250.000 74.000,250.900 74.000,249.100" fill="#000" stroke="#000" stroke-width="0.100"/>
+<polygon points="128.000,250.000 131.000,249.100 131.000,250.900" fill="#000" stroke="#000" stroke-width="0.100"/>
+<rect x="99.930" y="247.106" width="5.140" height="2.415" fill="white" opacity="0.92"/>
+<text x="102.500" y="248.900" font-family="DejaVu Sans" font-size="2.30" font-weight="normal" fill="#000" text-anchor="middle">510</text>
+<line x1="152.500" y1="289.500" x2="161.000" y2="289.500" stroke="#000" stroke-width="0.180"/>
+<line x1="152.500" y1="345.000" x2="161.000" y2="345.000" stroke="#000" stroke-width="0.180"/>
+<line x1="159.000" y1="289.500" x2="159.000" y2="345.000" stroke="#000" stroke-width="0.150"/>
+<polygon points="159.000,289.500 158.100,286.500 159.900,286.500" fill="#000" stroke="#000" stroke-width="0.100"/>
+<polygon points="159.000,345.000 159.900,348.000 158.100,348.000" fill="#000" stroke="#000" stroke-width="0.100"/>
+<rect x="155.230" y="315.456" width="5.140" height="2.415" fill="white" opacity="0.92" transform="rotate(-90.000 157.800 317.250)"/>
+<text x="157.800" y="317.250" font-family="DejaVu Sans" font-size="2.30" font-weight="normal" fill="#000" text-anchor="middle" transform="rotate(-90.000 157.800 317.250)">555</text>
+<line x1="210.000" y1="338.000" x2="210.000" y2="302.000" stroke="#000" stroke-width="0.350"/>
+<circle cx="210.000" cy="338.000" r="2.200" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<line x1="210.000" y1="308.000" x2="226.000" y2="296.000" stroke="#000" stroke-width="0.350"/>
+<text x="208.000" y="348.000" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">педаль тормоза</text>
+<line x1="226.000" y1="308.000" x2="226.000" y2="278.000" stroke="#000" stroke-width="0.350"/>
+<circle cx="226.000" cy="293.000" r="2.400" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="230.000" y="272.000" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">балансир</text>
+<polygon points="236.000,268.000 262.000,268.000 262.000,258.000 236.000,258.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="266.000" y="264.500" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">ГТЦ ⌀19 — перед</text>
+<polygon points="236.000,306.000 262.000,306.000 262.000,296.000 236.000,296.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="266.000" y="302.500" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">ГТЦ ⌀16 — зад</text>
+<line x1="226.000" y1="263.000" x2="340.000" y2="263.000" stroke="#000" stroke-width="0.350"/>
+<line x1="340.000" y1="263.000" x2="340.000" y2="293.000" stroke="#000" stroke-width="0.350"/>
+<line x1="226.000" y1="301.000" x2="350.000" y2="301.000" stroke="#000" stroke-width="0.350"/>
+<line x1="350.000" y1="301.000" x2="350.000" y2="318.000" stroke="#000" stroke-width="0.350"/>
+<polygon points="336.000,297.000 345.000,297.000 345.000,289.000 336.000,289.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="350.000" y="294.500" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">суппорты передние (2)</text>
+<polygon points="336.000,322.000 345.000,322.000 345.000,314.000 336.000,314.000" fill="#fff" stroke="#000" stroke-width="0.350"/>
+<text x="350.000" y="319.500" font-family="DejaVu Sans" font-size="2.40" font-weight="normal" fill="#000" text-anchor="start">суппорты задние (2)</text>
+<text x="210.000" y="240.000" font-family="DejaVu Sans" font-size="2.80" font-weight="bold" fill="#000" text-anchor="start">Схема тормозной системы (принципиальная)</text>
+<text x="392.000" y="8.000" font-family="DejaVu Sans" font-size="2.50" font-weight="bold" fill="#000" text-anchor="start">Таблица 1. Привод</text>
+<polygon points="392.000,49.900 570.000,49.900 570.000,13.000 392.000,13.000" fill="none" stroke="#000" stroke-width="0.180"/>
+<line x1="448.000" y1="49.900" x2="448.000" y2="13.000" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="17.100" x2="570.000" y2="17.100" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="21.200" x2="570.000" y2="21.200" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="25.300" x2="570.000" y2="25.300" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="29.400" x2="570.000" y2="29.400" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="33.500" x2="570.000" y2="33.500" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="37.600" x2="570.000" y2="37.600" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="41.700" x2="570.000" y2="41.700" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="45.800" x2="570.000" y2="45.800" stroke="#000" stroke-width="0.180"/>
+<text x="393.200" y="15.788" font-family="DejaVu Sans" font-size="2.20" font-weight="bold" fill="#000" text-anchor="start">Параметр</text>
+<text x="449.200" y="15.788" font-family="DejaVu Sans" font-size="2.20" font-weight="bold" fill="#000" text-anchor="start">Значение</text>
+<text x="393.200" y="19.888" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Двигатель</text>
+<text x="449.200" y="19.888" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">249 см³, 4Т, ~28 л.с.</text>
+<text x="393.200" y="23.988" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">КПП</text>
+<text x="449.200" y="23.988" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">6-ступ., секвентальная</text>
+<text x="393.200" y="28.088" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Главная передача</text>
+<text x="449.200" y="28.088" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">цепь 520, 14/42 T, i = 3,0</text>
+<text x="393.200" y="32.188" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Редуктор</text>
+<text x="449.200" y="32.188" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">конический, i = 3,9, дифф.</text>
+<text x="393.200" y="36.288" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Общее передаточное</text>
+<text x="449.200" y="36.288" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">i = 11,7 (6-я передача)</text>
+<text x="393.200" y="40.388" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Макс. скорость</text>
+<text x="449.200" y="40.388" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">≈ 85 км/ч при 9 000 об/мин</text>
+<text x="393.200" y="44.488" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Цепь</text>
+<text x="449.200" y="44.488" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">520, 132 звена, натяжитель</text>
+<text x="393.200" y="48.588" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Смазка цепи</text>
+<text x="449.200" y="48.588" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">цепное масло, каждые 200 км</text>
+<text x="392.000" y="65.000" font-family="DejaVu Sans" font-size="2.50" font-weight="bold" fill="#000" text-anchor="start">Таблица 2. Тормоза</text>
+<polygon points="392.000,106.900 570.000,106.900 570.000,70.000 392.000,70.000" fill="none" stroke="#000" stroke-width="0.180"/>
+<line x1="448.000" y1="106.900" x2="448.000" y2="70.000" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="74.100" x2="570.000" y2="74.100" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="78.200" x2="570.000" y2="78.200" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="82.300" x2="570.000" y2="82.300" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="86.400" x2="570.000" y2="86.400" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="90.500" x2="570.000" y2="90.500" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="94.600" x2="570.000" y2="94.600" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="98.700" x2="570.000" y2="98.700" stroke="#000" stroke-width="0.180"/>
+<line x1="392.000" y1="102.800" x2="570.000" y2="102.800" stroke="#000" stroke-width="0.180"/>
+<text x="393.200" y="72.788" font-family="DejaVu Sans" font-size="2.20" font-weight="bold" fill="#000" text-anchor="start">Параметр</text>
+<text x="449.200" y="72.788" font-family="DejaVu Sans" font-size="2.20" font-weight="bold" fill="#000" text-anchor="start">Значение</text>
+<text x="393.200" y="76.888" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Тормоза</text>
+<text x="449.200" y="76.888" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">гидравлические, 2 контура</text>
+<text x="393.200" y="80.988" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Диски передние</text>
+<text x="449.200" y="80.988" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">⌀240×4, вентилируемые</text>
+<text x="393.200" y="85.088" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Диски задние</text>
+<text x="449.200" y="85.088" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">⌀240×4, вентилируемые</text>
+<text x="393.200" y="89.188" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Суппорты</text>
+<text x="449.200" y="89.188" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">2-поршневые, плавающие</text>
+<text x="393.200" y="93.288" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">ГТЦ</text>
+<text x="449.200" y="93.288" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">⌀19 перед / ⌀16 зад</text>
+<text x="393.200" y="97.388" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Балансир</text>
+<text x="449.200" y="97.388" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">регулируемый, 60/40</text>
+<text x="393.200" y="101.488" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Жидкость</text>
+<text x="449.200" y="101.488" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">DOT 4, 0,35 л</text>
+<text x="393.200" y="105.588" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Ход педали / усилие</text>
+<text x="449.200" y="105.588" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">80 мм / 250 Н</text>
+<text x="392.000" y="132.000" font-family="DejaVu Sans" font-size="2.60" font-weight="bold" fill="#000" text-anchor="start">Указания по сборке</text>
+<text x="392.000" y="136.485" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">1.</text>
+<text x="397.000" y="136.485" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Цепь натягивать 15…20 мм свободного хода на середине ветви.</text>
+<text x="392.000" y="140.385" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">2.</text>
+<text x="397.000" y="140.385" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Стопорение гайки ведущей звёздочки — резьбовой фиксатор + шайба.</text>
+<text x="392.000" y="144.285" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">3.</text>
+<text x="397.000" y="144.285" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Тормозную систему прокачать, проверить отсутствие подтёков.</text>
+<text x="392.000" y="148.185" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">4.</text>
+<text x="397.000" y="148.185" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">Свободный ход педали — 5…10 мм, иначе перегрев дисков.</text>
+<text x="392.000" y="152.085" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">5.</text>
+<text x="397.000" y="152.085" font-family="DejaVu Sans" font-size="2.20" font-weight="normal" fill="#000" text-anchor="start">После 50 км — протяжка креплений привода и проверка цепи.</text>
+</g></svg>
