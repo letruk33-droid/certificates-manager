@@ -35,6 +35,12 @@
   .links a:hover{color:#9ecbff}
   footer{padding:22px 32px 50px;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}
   footer b{color:var(--txt)}
+  .btn{display:inline-flex;align-items:center;gap:8px;margin-top:20px;
+       padding:11px 18px;border-radius:9px;background:var(--acc);color:#1a1206;
+       font-weight:650;font-size:14px;text-decoration:none;border:0;cursor:pointer;
+       transition:filter .15s,transform .15s}
+  .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .btn small{font-weight:500;opacity:.75}
   .warn{margin-top:14px;padding:12px 14px;border-left:3px solid var(--acc);
         background:#1d2027;color:#c9d4e2;font-size:13px;border-radius:0 8px 8px 0}
 </style>
@@ -53,6 +59,9 @@
     <div><b>340 / 430</b>масса сухая / полная, кг</div>
     <div><b>25×8-12 / 25×10-12</b>колёса</div>
   </div>
+  <a class="btn" href="buggy-cross-kross-1.zip" download>
+    ⬇ Скачать всё <small>ZIP · 546 КБ · 34 файла</small>
+  </a>
 </header>
 
 <main>
@@ -68,6 +77,7 @@
 <footer>
   <b>Документы:</b> README.md · СПЕЦИФИКАЦИЯ.md · ТЕХНОЛОГИЯ_СБОРКИ.md ·
   векторные листы в <b>drawings/</b> (SVG) и <b>pdf/</b> (A2, 1:1).
+  Всё вместе — <b>buggy-cross-kross-1.zip</b>.
 </footer>
 
 <script>
